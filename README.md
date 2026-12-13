@@ -1,51 +1,76 @@
 <div align="center">
 
-<a href="https://cosmic-blunder.vercel.app/">
-  <img src="assets/banner.svg" alt="Anushka Dabhade — AI/ML engineer and researcher" width="100%">
-</a>
+<img src="readme-banner.svg" alt="Anushka Dabhade · Studio Portfolio" width="100%">
+
+# Anushka Dabhade · Studio
+
+**A portfolio styled as a grey photo studio, hosted by a TV-headed robot.**
+<br>
+<sub>CSE student · AI/ML researcher · builder</sub>
 
 <br>
 
-**CSE student · researcher · builder, based in Ahmedabad.**
-<br>
-I work on agentic AI, and on teaching deep learning to run on tiny hardware.
+<a href="https://cosmic-blunder.vercel.app"><img src="https://img.shields.io/badge/▶%20Visit%20the%20studio-0B0B0B?style=for-the-badge" alt="Visit the studio"></a>
 
-<br>
+<br><br>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Enter-6B1D31?style=for-the-badge)](https://cosmic-blunder.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-14060A?style=for-the-badge&logo=linkedin&logoColor=F2E6D6)](https://www.linkedin.com/in/anushka-dabhade-936b16349)
-[![Email](https://img.shields.io/badge/Email-Say%20hi-C4172A?style=for-the-badge&logo=gmail&logoColor=F2E6D6)](mailto:anushkadabhade134@gmail.com)
-
-
-[**cosmic-blunder.vercel.app**](https://cosmic-blunder.vercel.app/)
+<img src="https://img.shields.io/badge/Three.js-0B0B0B?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js">
+<img src="https://img.shields.io/badge/cannon--es-physics-2D4BFF?style=flat-square" alt="cannon-es">
+<img src="https://img.shields.io/badge/HTML%20·%20CSS%20·%20JS-FF3B1F?style=flat-square&logo=javascript&logoColor=white" alt="HTML CSS JS">
+<img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel">
 
 </div>
 
-<br>
+---
 
-## Pick a door
+## 📺 Preview
 
-My portfolio comes in two moods. Same person, different universe.
+<p align="center">
+  <img src="readme-preview.jpg" alt="Home screen on desktop" width="72%">
+  &nbsp;
+  <img src="readme-mobile.jpg" alt="Home screen on a phone" width="22%">
+</p>
 
-|  | **The Crimson Horizon** | **The Cosmic Builder** |
-| :-- | :-- | :-- |
-| **Mood** | Dark, cinematic, 3D | Warm, cosmic, hand-drawn |
-| **Enter** | [**Open →**](https://cosmic-blunder.vercel.app/anushka-horizon_6_4) | [**Open →**](https://cosmic-blunder.vercel.app/) |
+## ✨ What's inside
 
-<br>
+| | |
+|---|---|
+| 🤖 **The host** | A 3D TV-head robot whose eyes follow your cursor and flip channels when clicked |
+| 👀 **The loader** | Happy robot eyes glance around, say *"hello, human"*, then zoom into the studio |
+| 🎨 **Liquid colour** | Move over a heading and red and blue paint spreads through the letters |
+| ⌨️ **Skills** | A glowing "AD-85" keyboard, one key per skill |
+| 📡 **Experience** | Scroll to turn the knob and tune an old TV through each role |
+| 🧪 **Projects** | Every project has its own 3D prop, plus a physics jar full of tech |
+| 🏆 **Awards** | The little robot hops onto a podium and lifts a trophy |
+| 📱 **Everywhere** | Built to work on phones as well as laptops |
 
-## Right now
+## 🎛️ Built with
 
-- Interning as an **AI/ML engineer** at TechTrinetra7
-- Writing about **edge AI** for resource-constrained devices
-- Building agents that know when to hand things back to a human
+- **Three.js:** the robot, the props and the 3D scenes
+- **cannon-es:** physics for the tech jar and the *Let's talk* letters
+- **Plain HTML, CSS and JavaScript:** no framework
+- **Vercel:** hosting, with strict security headers
 
-<br>
+## 🚀 Run it locally
+
+```bash
+git clone https://github.com/Anushkad134/Cosmic-blunder.git
+cd Cosmic-blunder
+npx serve .
+```
+
+Then open **http://localhost:3000**.
+
+## 💬 Say hi
+
+<p>
+  <a href="https://www.linkedin.com/in/anushka-dabhade"><img src="https://img.shields.io/badge/LinkedIn-0B0B0B?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://github.com/Anushkad134"><img src="https://img.shields.io/badge/GitHub-0B0B0B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+</p>
+
+Always open to research collaborations, internships and conversations about AI.
 
 <div align="center">
-
-*The rest of the story lives on the portfolio.*
-
-[**cosmic-blunder.vercel.app**](https://cosmic-blunder.vercel.app/)
-
+<br>
+<sub>© 2026 Anushka Dabhade · Made in Ahmedabad</sub>
 </div>
