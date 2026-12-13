@@ -21,15 +21,6 @@
 
 </div>
 
----
-
-## 📺 Preview
-
-<p align="center">
-  <img src="readme-preview.jpg" alt="Home screen on desktop" width="72%">
-  &nbsp;
-  <img src="readme-mobile.jpg" alt="Home screen on a phone" width="22%">
-</p>
 
 ## ✨ What's inside
 
