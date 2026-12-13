@@ -4,20 +4,15 @@
 
 # Anushka Dabhade · Studio
 
-**A portfolio styled as a grey photo studio, hosted by a TV-headed robot.**
-<br>
+**A portfolio styled as a grey photo studio, hosted by a TV-headed robot.**<br>
 <sub>CSE student · AI/ML researcher · builder</sub>
 
-<br>
+<a href="https://cosmic-blunder.vercel.app"><img src="https://img.shields.io/badge/Visit%20the%20studio%20→-FF3B1F?style=for-the-badge" alt="Visit the studio"></a>
 
-<a href="https://cosmic-blunder.vercel.app"><img src="https://img.shields.io/badge/▶%20Visit%20the%20studio-0B0B0B?style=for-the-badge" alt="Visit the studio"></a>
-
-<br><br>
-
-<img src="https://img.shields.io/badge/Three.js-0B0B0B?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js">
+<img src="https://img.shields.io/badge/Three.js-555555?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js">
 <img src="https://img.shields.io/badge/cannon--es-physics-2D4BFF?style=flat-square" alt="cannon-es">
 <img src="https://img.shields.io/badge/HTML%20·%20CSS%20·%20JS-FF3B1F?style=flat-square&logo=javascript&logoColor=white" alt="HTML CSS JS">
-<img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel">
+<img src="https://img.shields.io/badge/Vercel-555555?style=flat-square&logo=vercel&logoColor=white" alt="Vercel">
 
 </div>
 
